@@ -1,0 +1,79 @@
+{
+  "settings": {
+    "logoUrl": "",
+    "brandName": "傑報人力銀行",
+    "bannerInterval": 5,
+    "loginLink": {
+      "text": "登入/註冊",
+      "color": "#1e3a8a",
+      "fontSize": 14,
+      "url": "#"
+    }
+  },
+  "banners": [
+    {
+      "id": 1,
+      "image": "/images/1771824095921-36741913.png",
+      "title": "2025 職涯發展新趨勢",
+      "subtitle": "掌握未來職場競爭力，從現在開始規劃您的職涯藍圖。",
+      "buttonText": "立即查看",
+      "link": "#",
+      "overlayColor": "#000000",
+      "overlayOpacity": 0.4
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=1200&auto=format&fit=crop",
+      "title": "金融理財專才招募中",
+      "subtitle": "多家知名銀行與金融機構，提供優渥福利與完整培訓制度。",
+      "buttonText": "了解更多",
+      "link": "#",
+      "overlayColor": "#1e3a8a",
+      "overlayOpacity": 0.5
+    },
+    {
+      "id": 3,
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200&auto=format&fit=crop",
+      "title": "物流理貨員即刻上工",
+      "subtitle": "免經驗可、班別彈性，提供高額獎金與穩定工作環境。",
+      "buttonText": "馬上應徵",
+      "link": "#",
+      "overlayColor": "#374151",
+      "overlayOpacity": 0.5
+    }
+  ],
+  "auth": {
+    "username": "facemark7777777",
+    "password": "facemark7777777"
+  },
+  "pages": [
+    {
+      "id": "1",
+      "title": "求職服務",
+      "slug": "jobs",
+      "content": "<h1>求職服務</h1><p>歡迎來到傑報人力銀行求職服務頁面。</p><p>我們提供多樣化的職缺，幫助您找到理想的工作。</p>",
+      "showInMenu": true
+    },
+    {
+      "id": "2",
+      "title": "職涯發展",
+      "slug": "career",
+      "content": "<h1>職涯發展</h1><p>規劃您的未來，掌握職場趨勢。</p>",
+      "showInMenu": true
+    },
+    {
+      "id": "3",
+      "title": "學生專區",
+      "slug": "students",
+      "content": "<h1>學生專區</h1><p>實習機會、工讀職缺，為您的履歷加分。</p>",
+      "showInMenu": true
+    },
+    {
+      "id": "4",
+      "title": "新鮮人專區",
+      "slug": "freshman",
+      "content": "<h1>新鮮人專區</h1><p>踏出職場第一步，我們與您同行。</p>",
+      "showInMenu": true
+    }
+  ]
+}
